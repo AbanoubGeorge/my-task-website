@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
-import io from 'socket.io-client'
-import type { Socket } from 'socket.io-client'
+import { io } from 'socket.io-client'
+
+type SocketType = ReturnType<typeof io>
 
 export const useWebSocket = (enabled: boolean) => {
   const [isConnected, setIsConnected] = useState(false)
