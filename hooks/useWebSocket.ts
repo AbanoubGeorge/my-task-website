@@ -5,7 +5,7 @@ type SocketType = ReturnType<typeof io>
 
 export const useWebSocket = (enabled: boolean) => {
   const [isConnected, setIsConnected] = useState(false)
-  const socketRef = useRef<Socket | null>(null)
+  const socketRef = useRef<SocketType | null>(null)
 
   useEffect(() => {
     if (!enabled) return
