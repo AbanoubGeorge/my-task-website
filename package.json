@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node socket-server.js",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "NODE_ENV=production node socket-server.js",
     "lint": "eslint"
   },
